@@ -473,39 +473,6 @@ function bindEvents() {
     btn.textContent = open ? 'Hide table ▲' : 'View all contracts ▼';
   });
 
-  // Kit email capture
-  const kitForm = el('kit-form');
-  if (kitForm) {
-    kitForm.addEventListener('submit', async e => {
-      e.preventDefault();
-      const emailInput = el('kit-email');
-      const submitBtn  = el('kit-submit');
-      const errorEl    = el('kit-error');
-      const email = emailInput.value.trim();
-      if (!email) return;
-
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Sending…';
-      errorEl.setAttribute('hidden', '');
-
-      try {
-        // mode: 'no-cors' avoids CORS preflight — response is opaque but submission fires
-        await fetch('https://app.kit.com/forms/9520667/subscriptions', {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams({ email_address: email }).toString(),
-        });
-        kitForm.setAttribute('hidden', '');
-        el('kit-success').removeAttribute('hidden');
-      } catch (_) {
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Send me the cheat sheet →';
-        errorEl.removeAttribute('hidden');
-      }
-    });
-  }
-
   document.querySelectorAll('.faq-q').forEach(btn =>
     btn.addEventListener('click', () => {
       const item = btn.closest('.faq-item');
