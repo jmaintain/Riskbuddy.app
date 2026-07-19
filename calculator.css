@@ -666,116 +666,6 @@ tbody td { padding: 0.5rem 0.9rem; color: var(--text-1); vertical-align: middle;
 }
 .faq-item.open .faq-a { display: block; }
 
-/* ─── Email Capture ──────────────────────────────────────────────────────────── */
-.capture-section { padding: 1.75rem 0 0; }
-.capture-card {
-  background: linear-gradient(135deg, var(--bg-1) 0%, var(--bg-2) 100%);
-  border: 1px solid var(--blue);
-  border-radius: var(--radius);
-  padding: 2rem;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.5rem;
-  align-items: center;
-}
-@media (max-width: 680px) { .capture-card { grid-template-columns: 1fr; gap: 1.5rem; } }
-.capture-eyebrow {
-  font-size: 0.65rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--green);
-  margin-bottom: 0.4rem;
-}
-.capture-card h2 {
-  font-size: 1.15rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.6rem;
-  line-height: 1.25;
-}
-.capture-desc {
-  font-size: 0.86rem;
-  color: var(--text-1);
-  line-height: 1.6;
-  margin-bottom: 0.9rem;
-}
-.capture-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-}
-.capture-list li {
-  font-size: 0.82rem;
-  color: var(--text-2);
-  padding-left: 1.2rem;
-  position: relative;
-}
-.capture-list li::before {
-  content: '✓';
-  position: absolute;
-  left: 0;
-  color: var(--green);
-  font-weight: 700;
-}
-.capture-form { display: flex; flex-direction: column; justify-content: center; }
-.kit-form { display: flex; flex-direction: column; gap: 0.7rem; }
-.kit-label { font-size: 0.75rem; font-weight: 600; color: var(--text-1); }
-.kit-input {
-  width: 100%;
-  background: var(--bg-0);
-  border: 1px solid var(--border-2);
-  border-radius: var(--radius-sm);
-  color: var(--text-0);
-  font-size: 0.95rem;
-  padding: 0.65rem 0.85rem;
-  transition: border-color 0.15s, box-shadow 0.15s;
-}
-.kit-input:focus {
-  outline: none;
-  border-color: var(--blue);
-  box-shadow: 0 0 0 3px var(--blue-dim);
-}
-.kit-input::placeholder { color: var(--text-2); }
-.kit-submit {
-  width: 100%;
-  background: var(--blue);
-  color: #fff;
-  border: none;
-  border-radius: var(--radius-sm);
-  font-size: 0.9rem;
-  font-weight: 700;
-  padding: 0.72rem 1rem;
-  cursor: pointer;
-  transition: background 0.13s;
-  letter-spacing: 0.01em;
-}
-.kit-submit:hover:not(:disabled) { background: var(--blue-hover); }
-.kit-submit:disabled { opacity: 0.6; cursor: not-allowed; }
-.kit-privacy { font-size: 0.72rem; color: var(--text-2); text-align: center; }
-.kit-success {
-  background: var(--green-bg);
-  border: 1px solid var(--green-border);
-  border-radius: var(--radius-sm);
-  padding: 1.5rem 1.25rem;
-  text-align: center;
-}
-.kit-success[hidden], .kit-error[hidden] { display: none; }
-.kit-success-icon { font-size: 1.6rem; color: var(--green); margin-bottom: 0.5rem; }
-.kit-success p { font-size: 0.87rem; color: var(--text-1); line-height: 1.5; }
-.kit-success strong { color: var(--text-0); }
-.kit-success-sub { margin-top: 0.3rem; color: var(--text-2) !important; font-size: 0.8rem; }
-.kit-error {
-  background: var(--red-bg);
-  border: 1px solid var(--red-border);
-  border-radius: var(--radius-sm);
-  padding: 0.75rem 0.9rem;
-  font-size: 0.83rem;
-  color: var(--text-1);
-  margin-top: 0.5rem;
-}
-
 /* ─── Footer ─────────────────────────────────────────────────────────────────── */
 .site-footer {
   background: var(--bg-1);
@@ -789,7 +679,7 @@ tbody td { padding: 0.5rem 0.9rem; color: var(--text-1); vertical-align: middle;
 .footer-brand { margin-top: 0.5rem; }
 .footer-brand a { color: var(--text-2); }
 .footer-brand a:hover { color: var(--text-0); }
-.kofi-btn {
+.tip-btn {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -803,10 +693,10 @@ tbody td { padding: 0.5rem 0.9rem; color: var(--text-1); vertical-align: middle;
   margin-bottom: 1rem;
   text-decoration: none;
 }
-.kofi-btn:hover {
-  color: #ff5e5b;
-  border-color: rgba(255, 94, 91, 0.45);
-  background: rgba(255, 94, 91, 0.06);
+.tip-btn:hover {
+  color: #00d632;
+  border-color: rgba(0, 214, 50, 0.45);
+  background: rgba(0, 214, 50, 0.06);
   text-decoration: none;
 }
 
